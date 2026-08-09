@@ -64,7 +64,7 @@ void scanWorker(std::string ip, int startPort, int endPort) {
 
 int main(int argc, char* argv[]) {
     std::cout << "=========================================\n";
-    std::cout << "   NetScan — Multithreaded TCP Scanner   \n";
+   std::cout << "   NetScan - Multithreaded TCP Scanner   \n";
     std::cout << "=========================================\n\n";
 
     if (argc < 4) {
